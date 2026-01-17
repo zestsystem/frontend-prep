@@ -1,0 +1,105 @@
+:root {
+  font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  color-scheme: light dark;
+  color: rgba(255, 255, 255, 0.87);
+  background-color: #242424;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+.app {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+nav {
+  margin-bottom: 2rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid #444;
+}
+
+nav a {
+  color: #fbf0df;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+h1 {
+  font-size: 2em;
+  margin-bottom: 1.5rem;
+}
+
+h2 {
+  font-size: 1.5em;
+}
+
+/* Question List */
+.question-list ul {
+  list-style: none;
+  padding: 0;
+}
+
+.question-list li {
+  margin-bottom: 0.5rem;
+}
+
+.question-list a {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem;
+  background: #1a1a1a;
+  border-radius: 8px;
+  color: #fff;
+  text-decoration: none;
+  transition: background 0.2s;
+}
+
+.question-list a:hover {
+  background: #2a2a2a;
+}
+
+.difficulty {
+  font-size: 0.75em;
+  padding: 0.25rem 0.5rem;
+  border-radius: 4px;
+  text-transform: uppercase;
+}
+
+.difficulty.easy {
+  background: #22c55e;
+  color: #000;
+}
+
+.difficulty.medium {
+  background: #f59e0b;
+  color: #000;
+}
+
+.difficulty.hard {
+  background: #ef4444;
+  color: #fff;
+}
+
+/* Question Container */
+.question-container {
+  text-align: left;
+}
+
+.implementation {
+  margin-top: 2rem;
+  padding: 1rem;
+  border: 1px dashed #444;
+  border-radius: 8px;
+  min-height: 200px;
+}
